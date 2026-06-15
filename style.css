@@ -1,0 +1,32 @@
+body 
+{
+    background-color: grey;
+    border: lightgray solid 3px;
+    border-radius: 3px;
+    font-family:'Times New Roman', Times, serif;
+    
+}
+a{
+    color: darkgreen;
+    margin-right: 1px;
+    text-decoration: none;
+}
+    .top-nav{
+        text-align: center;
+        text-decoration: none;
+
+    }
+img 
+{ display: block; margin: 0 auto; 
+border: lightgray solid 3px;}
+
+h1,h2,h3{
+    text-align: center;
+    color: white;
+}
+p{
+    font-size: 15px;
+    text-align: center;
+    color: white;
+
+}
